@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style
+        name="Base.Theme.SmartExpenseBudgetTracker"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">#087F73</item>
+
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#075B53</item>
+
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+
+        <item name="colorOnSurface">#17312E</item>
+
+        <item name="android:windowBackground">#F1F5F4</item>
+
+        <item name="android:statusBarColor">#075B53</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:navigationBarColor">#075B53</item>
+
+        <item name="android:fontFamily">sans</item>
+
+    </style>
+
+    <style
+        name="Theme.SmartExpenseBudgetTracker"
+        parent="Base.Theme.SmartExpenseBudgetTracker" />
+
+</resources>
